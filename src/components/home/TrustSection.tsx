@@ -6,7 +6,7 @@ const pillars = [
   { icon: Shield, title:'GDC Regulated',    text:'Every dentist and clinical team member holds current GDC registration — the legal requirement for practising dentistry in the UK.',       colour:'text-sky-base',   bg:'bg-sky-pale'   },
   { icon: Heart,  title:'Genuinely Caring', text:'We take time to understand your concerns. Whether you are anxious, in pain or simply due a check-up, our approach is always patient-first.', colour:'text-rose-500', bg:'bg-rose-50'    },
   { icon: Award,  title:'Clinical Excellence',text:'Our team invest in continuous professional development, bringing modern techniques and evidence-based care to every appointment.',          colour:'text-amber-500',  bg:'bg-amber-50'   },
-  { icon: Users,  title:'Community Practice', text:'We are proud to be part of the Minster on Sea and Sheerness community — a local practice caring for local families, generation after generation.',   colour:'text-navy-600', bg:'bg-slate-light' },
+  { icon: Users,  title:'Community Practice', text:'We are proud to be part of the Urchfont and Devizes community — a local practice caring for local families, generation after generation.',   colour:'text-navy-600', bg:'bg-slate-light' },
 ];
 
 export default function TrustSection() {
@@ -23,7 +23,7 @@ export default function TrustSection() {
           <div className={`relative ${inView ? 'animate-slide-left' : 'opacity-0'}`}>
             <div className="relative rounded-3xl overflow-hidden shadow-navy-lg">
               <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=800&h=600&fit=crop&q=85"
-                   alt="Blue Raven Dental and Facial Cosmetics clinical area" className="w-full h-80 object-cover" loading="lazy"/>
+                   alt="Urchfont Dental Care clinical area" className="w-full h-80 object-cover" loading="lazy"/>
               <div className="absolute inset-0 bg-gradient-to-t from-navy-900/20 to-transparent"/>
             </div>
 
@@ -63,7 +63,7 @@ export default function TrustSection() {
               <span className="text-gradient">Genuinely Trust</span>
             </h2>
             <p className="body-lg mb-4">
-              At Blue Raven Dental and Facial Cosmetics at 2-4 Halfway Road, Halfway, Minster on Sea, we believe every patient deserves exceptional, compassionate dental and aesthetic treatment in a welcoming environment — whether you're on the NHS or choosing private care.
+              At Urchfont Dental Care on High Street, Urchfont, we believe every patient deserves exceptional, compassionate dental treatment in a welcoming environment — whether you're on the NHS or choosing private care.
             </p>
             <p className="body-lg mb-8">
               Our GDC-registered team delivers everything from routine check-ups to full smile transformations, always at your pace and always with your wellbeing as our first priority.

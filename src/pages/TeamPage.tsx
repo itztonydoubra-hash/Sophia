@@ -16,7 +16,7 @@ export default function TeamPage() {
           </div>
           <h1 className="display-lg text-white mb-5">Our Dental Team</h1>
           <p className="text-white/65 text-lg max-w-xl mx-auto">
-            Meet the dedicated, GDC-registered professionals who make Blue Raven Dental and Facial Cosmetics exceptional.
+            Meet the dedicated, GDC-registered professionals who make Urchfont Dental Care exceptional.
           </p>
         </div>
       </section>
@@ -26,7 +26,7 @@ export default function TeamPage() {
           <div className="bg-sky-pale border border-sky-soft rounded-2xl p-5 mb-10 flex gap-3">
             <Shield size={18} className="text-sky-base shrink-0 mt-0.5"/>
             <p className="text-navy-700 text-sm leading-relaxed">
-              <strong>All dental professionals at Blue Raven Dental and Facial Cosmetics are registered with the General Dental Council (GDC).</strong>{' '}
+              <strong>All dental professionals at Urchfont Dental Care are registered with the General Dental Council (GDC).</strong>{' '}
               Under the Dentists Act 1984, only GDC-registered individuals may carry out dental work in the UK. Verify any registration at{' '}
               <a href="https://www.gdc-uk.org" target="_blank" rel="noopener noreferrer" className="text-sky-base hover:underline inline-flex items-center gap-1">
                 gdc-uk.org <ExternalLink size={11}/>

@@ -6,7 +6,7 @@ export default function CookiePolicyPage() {
         <div className="wrap relative z-10 text-center">
           <h1 className="display-lg text-white mb-5">Cookie Policy</h1>
           <p className="text-white/65 text-lg max-w-xl mx-auto">
-            How Blue Raven Dental and Facial Cosmetics uses cookies and similar technologies on this website.
+            How Urchfont Dental Care uses cookies and similar technologies on this website.
           </p>
         </div>
       </section>
@@ -177,7 +177,7 @@ export default function CookiePolicyPage() {
             <div>
               <h2 className="font-bold text-navy-800 text-xl mb-4">7. Contact Us</h2>
               <p className="text-slate-dark text-sm leading-relaxed">
-                If you have any questions about our use of cookies, please contact us at <a href="/contact" className="text-sky-base hover:underline">blueravendental.co.uk/contact</a> or by post at Blue Raven Dental and Facial Cosmetics, 2-4 Halfway Road, Halfway, Minster on Sea, Sheerness, Kent, ME12 3AU.
+                If you have any questions about our use of cookies, please contact us at <a href="/contact" className="text-sky-base hover:underline">urchfontdentalcare.co.uk/contact</a> or by post at Urchfont Dental Care, High Street, Urchfont, Devizes, Wiltshire, SN10 4QH.
               </p>
               <p className="text-slate-dark text-sm leading-relaxed mt-3">
                 This Cookie Policy was last reviewed: [PLACEHOLDER: Insert review date before launch]

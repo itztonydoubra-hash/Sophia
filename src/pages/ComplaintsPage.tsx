@@ -58,7 +58,7 @@ export default function ComplaintsPage() {
           <div className="max-w-3xl mx-auto mb-16">
             <h2 className="display-md text-navy-800 mb-5">Our Commitment to You</h2>
             <div className="space-y-4 text-slate-dark text-sm leading-relaxed">
-              <p>Blue Raven Dental and Facial Cosmetics is committed to providing the highest standard of dental care. We recognise that occasionally things may not go as expected, and we welcome feedback as an opportunity to learn and improve.</p>
+              <p>Urchfont Dental Care is committed to providing the highest standard of dental care. We recognise that occasionally things may not go as expected, and we welcome feedback as an opportunity to learn and improve.</p>
               <p>Our complaints procedure is designed to be fair, transparent and straightforward. All complaints are treated with respect, confidentiality and without prejudice to your ongoing care.</p>
               <p>Our in-practice complaints manager is <strong>[PLACEHOLDER: Name and role of complaints manager]</strong>. You can contact them directly at any time.</p>
             </div>

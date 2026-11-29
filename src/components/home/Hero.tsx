@@ -66,14 +66,14 @@ export default function Hero() {
             </h1>
 
             <p className="text-white/75 text-lg leading-relaxed max-w-lg mb-8 animate-fade-up delay-200">
-              NHS and private dentistry and facial cosmetics for the whole family — delivered with skill, compassion and genuine care.
-              Serving Minster on Sea, Sheerness and Kent.
+              NHS and private dentistry and dental care for the whole family — delivered with skill, compassion and genuine care.
+              Serving Urchfont, Devizes and Wiltshire.
             </p>
 
             {/* Address */}
             <div className="flex items-center gap-2 text-white/60 text-sm mb-8 animate-fade-up delay-300">
               <MapPin size={15} className="text-sky-mid shrink-0"/>
-              <span>2-4 Halfway Road, Halfway, Minster on Sea, Sheerness, Kent, ME12 3AU</span>
+              <span>High Street, Urchfont, Devizes, Wiltshire, SN10 4QH</span>
             </div>
 
             {/* Features */}
@@ -99,7 +99,7 @@ export default function Hero() {
 
             {/* Stats */}
             <div className="grid grid-cols-3 gap-5 mt-10 pt-8 border-t border-white/15 animate-fade-up delay-500">
-              {[['20+','Years Serving Kent'],['4.9★','Google Rating'],['5,000+','Happy Patients']].map(([v,l])=>(
+              {[['20+','Years Serving Wiltshire'],['4.9★','Google Rating'],['5,000+','Happy Patients']].map(([v,l])=>(
                 <div key={l} className="text-center">
                   <div className="text-2xl font-bold text-white">{v}</div>
                   <div className="text-white/50 text-xs mt-0.5">{l}</div>

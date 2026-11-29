@@ -1,0 +1,121 @@
+export const faqs = [
+  {
+    id: 1,
+    category: 'general',
+    question: 'Are you accepting new NHS patients?',
+    answer: '[PLACEHOLDER: Please contact the practice to enquire about current NHS patient availability. NHS capacity changes regularly and we recommend calling us directly to check current availability for new registrations.]',
+  },
+  {
+    id: 2,
+    category: 'general',
+    question: 'How do I register as a new patient?',
+    answer: 'Registering with us is simple. You can contact us by phone, email, or use our online booking form to request a new patient appointment. We will ask you to complete a short medical and dental history form before your first visit. We welcome patients of all ages.',
+  },
+  {
+    id: 3,
+    category: 'appointments',
+    question: 'How do I book an appointment?',
+    answer: 'You can book an appointment online using our booking form on this website, by calling us directly, or by sending a WhatsApp message. We also offer a recall system for existing patients — we will contact you when your review is due.',
+  },
+  {
+    id: 4,
+    category: 'appointments',
+    question: 'What happens at my first appointment?',
+    answer: 'Your first visit includes a comprehensive examination of your teeth, gums and soft tissues. We will take any clinically necessary X-rays, discuss your dental goals, and create a personalised treatment plan. We encourage you to ask any questions — we are here to help.',
+  },
+  {
+    id: 5,
+    category: 'nervous',
+    question: 'I am very anxious about dental visits. Can you help?',
+    answer: 'Absolutely. Many of our patients share this concern and we are experienced in caring for nervous patients. We use a gentle, unhurried approach, explain every step before we do it, and welcome you to signal if you need a break at any time. We can also discuss sedation options if appropriate. Please let us know when booking so we can arrange additional time for you.',
+  },
+  {
+    id: 6,
+    category: 'nervous',
+    question: 'Do you offer sedation for anxious patients?',
+    answer: '[PLACEHOLDER: Please verify with the practice whether conscious sedation (inhalation sedation / IV sedation) is available. Update this answer accordingly.]',
+  },
+  {
+    id: 7,
+    category: 'emergency',
+    question: 'I have a dental emergency — what should I do?',
+    answer: 'If you have a dental emergency, please call us as early as possible. We reserve emergency slots each day for urgent cases. If you are in severe pain outside of our opening hours, please call NHS 111 (available 24 hours) who can direct you to emergency dental services.',
+  },
+  {
+    id: 8,
+    category: 'emergency',
+    question: 'What counts as a dental emergency?',
+    answer: 'Dental emergencies include: severe toothache, dental abscess or swelling, knocked-out or badly chipped tooth, broken crown or filling causing pain, significant mouth bleeding, or swelling that is spreading. For life-threatening emergencies, always call 999 or attend A&E.',
+  },
+  {
+    id: 9,
+    category: 'treatments',
+    question: 'Is teeth whitening available on the NHS?',
+    answer: 'No. Teeth whitening is a cosmetic procedure and is not available on the NHS. We offer professional take-home and in-surgery whitening treatments privately. Please contact us for current pricing.',
+  },
+  {
+    id: 10,
+    category: 'treatments',
+    question: 'How long do dental implants last?',
+    answer: 'With good oral hygiene and regular dental reviews, dental implants can last a lifetime. The crown on top of the implant may need replacing after 15–20 years. We will advise you on proper implant care at each stage of your treatment.',
+  },
+  {
+    id: 11,
+    category: 'children',
+    question: 'Is dental treatment free for children?',
+    answer: 'Yes. NHS dental treatment is free for anyone under the age of 18, or under 19 if in full-time education. We encourage bringing children from an early age to build positive associations with dental visits. Private dental care for children is also available.',
+  },
+  {
+    id: 12,
+    category: 'pricing',
+    question: 'How much does private dental treatment cost?',
+    answer: '[PLACEHOLDER: Pricing varies by treatment. Please refer to our Pricing page or contact the practice for a personalised treatment plan and cost estimate. We always provide a written treatment plan and cost before commencing any treatment.]',
+  },
+  {
+    id: 13,
+    category: 'pricing',
+    question: 'Do you offer payment plans?',
+    answer: '[PLACEHOLDER: Please verify with the practice whether payment plans or dental finance options are available, and update this answer with accurate details.]',
+  },
+  {
+    id: 14,
+    category: 'general',
+    question: 'Where are you located and is there parking?',
+    answer: '[PLACEHOLDER: Provide practice address, directions from key landmarks, and parking information. Update with accurate details before going live.]',
+  },
+  {
+    id: 15,
+    category: 'general',
+    question: 'Is the practice accessible for patients with disabilities?',
+    answer: '[PLACEHOLDER: Confirm and describe the accessibility provisions at the practice — wheelchair access, hearing loops, etc. Update before going live.]',
+  },
+  {
+    id: 16,
+    category: 'general',
+    question: 'How do I make a complaint?',
+    answer: 'We take all feedback seriously and are committed to resolving concerns promptly. Please speak to our Practice Manager in the first instance, or write to us at the practice address. Full details of our complaints procedure are available on our Complaints page or on request at reception.',
+  },
+  {
+    id: 17,
+    category: 'treatments',
+    question: 'Is Invisalign suitable for everyone?',
+    answer: 'Invisalign can treat a wide range of orthodontic cases including crowding, spacing, overbites and underbites. The best way to find out if you are suitable is to book a complimentary Invisalign consultation with one of our dentists.',
+  },
+  {
+    id: 18,
+    category: 'general',
+    question: 'How is Urchfont Dental Care regulated?',
+    answer: 'Urchfont Dental Care is registered with the Care Quality Commission (CQC) and all our dental professionals are registered with the General Dental Council (GDC). The practice operates in full compliance with the Dentists Act 1984, GDC Standards for the Dental Team, and all relevant UK healthcare regulations.',
+  },
+];
+
+export const faqCategories = [
+  { id: 'all', label: 'All Questions' },
+  { id: 'general', label: 'General' },
+  { id: 'appointments', label: 'Appointments' },
+  { id: 'nervous', label: 'Nervous Patients' },
+  { id: 'emergency', label: 'Emergencies' },
+  { id: 'treatments', label: 'Treatments' },
+  { id: 'children', label: 'Children' },
+  { id: 'pricing', label: 'Pricing' },
+];

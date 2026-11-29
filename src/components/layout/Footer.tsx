@@ -19,13 +19,13 @@ export default function Footer() {
                 </svg>
               </div>
               <div className="leading-tight">
-                <div className="font-bold text-white text-[13px]">Blue Raven Dental</div>
-                <div className="text-sky-base text-[9px] font-bold tracking-widest uppercase">&amp; Facial Cosmetics</div>
+                <div className="font-bold text-white text-[13px]">Urchfont</div>
+                <div className="text-sky-base text-[9px] font-bold tracking-widest uppercase">Dental Care</div>
               </div>
             </Link>
 
             <p className="text-white/55 text-sm leading-relaxed mb-5">
-              Providing exceptional NHS and private dental and facial cosmetic care to patients across Minster on Sea, Sheerness and the wider Kent community.
+              Providing exceptional NHS and private dental care to patients across Urchfont, Devizes and the wider Wiltshire community.
             </p>
 
             <div className="space-y-2">
@@ -181,7 +181,7 @@ export default function Footer() {
       <div className="border-t border-white/10">
         <div className="wrap py-5 flex flex-col md:flex-row justify-between items-center gap-4">
           <div className="text-white/35 text-xs text-center md:text-left space-y-0.5">
-            <p>© {year} Blue Raven Dental and Facial Cosmetics. All rights reserved.</p>
+            <p>© {year} Urchfont Dental Care. All rights reserved.</p>
             <p>Registered with the GDC · Regulated by the CQC · Compliant with the Dentists Act 1984</p>
           </div>
           <div className="flex flex-wrap justify-center gap-4">

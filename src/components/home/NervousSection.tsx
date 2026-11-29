@@ -32,7 +32,7 @@ export default function NervousSection() {
               <span className="text-gradient">We Understand.</span>
             </h2>
             <p className="body-lg mb-4">
-              Dental anxiety is one of the most common fears — it is estimated that up to 25% of adults in the UK experience some level of dental fear. At Blue Raven Dental and Facial Cosmetics, we have extensive experience in caring for nervous patients of all ages.
+              Dental anxiety is one of the most common fears — it is estimated that up to 25% of adults in the UK experience some level of dental fear. At Urchfont Dental Care, we have extensive experience in caring for nervous patients of all ages.
             </p>
             <p className="body-lg mb-6">
               Many of our most loyal patients first came to us feeling very anxious. With patience and the right support, they now attend regularly and maintain excellent oral health.
