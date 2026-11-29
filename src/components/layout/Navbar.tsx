@@ -50,7 +50,7 @@ export default function Navbar() {
               Accepting NHS &amp; Private Patients
             </span>
             <span className="text-white/30">|</span>
-            <span>High Street, Urchfont, Devizes, Wiltshire, SN10 4QH</span>
+            <span>2-4 Halfway Road, Halfway, Minster on Sea, Sheerness, Kent, ME12 3AU</span>
           </div>
           <div className="flex items-center gap-4">
             <a href={`tel:${practice.contact.phoneRaw}`}
@@ -75,7 +75,7 @@ export default function Navbar() {
           <div className="flex items-center justify-between h-[68px]">
 
             {/* Logo */}
-            <Link to="/" aria-label="Urchfont Dental Care — Home" className="flex items-center gap-3 group shrink-0">
+            <Link to="/" aria-label="Blue Raven Dental and Facial Cosmetics — Home" className="flex items-center gap-3 group shrink-0">
               <div className="relative">
                 <div className="w-11 h-11 bg-navy-900 rounded-xl flex items-center justify-center shadow-navy group-hover:scale-105 transition-transform duration-300">
                   <svg viewBox="0 0 40 40" className="w-6 h-6 fill-white" aria-hidden="true">
@@ -87,8 +87,8 @@ export default function Navbar() {
                 <span className="absolute -top-0.5 -right-0.5 w-3 h-3 rounded-full bg-sky-base border-2 border-white animate-pulse-soft" />
               </div>
               <div className="leading-tight">
-                <div className="font-bold text-navy-800 text-[15px] tracking-tight">Urchfont</div>
-                <div className="text-sky-base text-[10px] font-bold tracking-widest uppercase">Dental Care</div>
+                <div className="font-bold text-navy-800 text-[13px] tracking-tight">Blue Raven Dental</div>
+                <div className="text-sky-base text-[9px] font-bold tracking-widest uppercase">&amp; Facial Cosmetics</div>
               </div>
             </Link>
 

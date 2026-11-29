@@ -21,7 +21,7 @@ function respond(input: string): string {
     return `🕐 **Opening Hours**\n\n${practice.hours.map(h=>`**${h.day}:** ${h.hours}`).join('\n')}\n\n*All hours are placeholder — please verify with the practice before launch.*`;
 
   if (/address|location|where|direct|park|find.*us/i.test(q))
-    return `📍 **Our Address**\n\n**High Street, Urchfont, Devizes, Wiltshire, SN10 4QH**\n\nFind us on [Google Maps](${practice.address.mapsLink}).\n\n[PLACEHOLDER: Add specific directions and parking info before launch.]`;
+    return `📍 **Our Address**\n\n**Blue Raven Dental and Facial Cosmetics**\n2-4 Halfway Road, Halfway\nMinter on Sea, Sheerness, Kent, ME12 3AU\n\nFind us on [Google Maps](${practice.address.mapsLink}).\n\n[PLACEHOLDER: Add specific directions and parking info before launch.]`;
 
   if (/book|appoint|schedule|see.*dentist|visit/i.test(q))
     return `📅 **Booking an Appointment**\n\n• **Online:** Use our [booking form](/contact#book)\n• **Phone:** Call us on **${practice.contact.phone}**\n• **WhatsApp:** Message ${practice.contact.whatsapp}\n\nNew patients are very welcome — please mention if you are registering for the first time.`;
@@ -51,7 +51,7 @@ function respond(input: string): string {
     return `👋 **Registering as a New Patient**\n\nWe welcome NHS and private patients.\n\n1. Call **${practice.contact.phone}** or fill in our [online form](/contact#book)\n2. We book your initial examination\n3. Complete a short health questionnaire\n4. Your first visit — full examination and care plan\n\n[PLACEHOLDER: Confirm current NHS patient availability with the practice.]`;
 
   if (/gdc|regulation|regulated|dentists act|cqc|compliance/i.test(q))
-    return `⚖️ **Regulation & Compliance**\n\nUrchfont Dental Care operates under full UK dental regulation:\n\n• **Dentists Act 1984** — primary UK dental legislation\n• **GDC** — all clinicians hold current GDC registration\n• **CQC** — registered with the Care Quality Commission\n• **NHS England** — provider of NHS dental services\n\nSee our [About page](/about#compliance) or visit [gdc-uk.org](https://www.gdc-uk.org).`;
+    return `⚖️ **Regulation & Compliance**\n\nBlue Raven Dental and Facial Cosmetics operates under full UK dental regulation:\n\n• **Dentists Act 1984** — primary UK dental legislation\n• **GDC** — all clinicians hold current GDC registration\n• **CQC** — registered with the Care Quality Commission\n• **NHS England** — provider of NHS dental services\n\nSee our [About page](/about#compliance) or visit [gdc-uk.org](https://www.gdc-uk.org).`;
 
   if (/complaint|complain|unhappy|dissatisfied/i.test(q))
     return `📋 **Making a Complaint**\n\nWe take all feedback seriously.\n\n1. Speak to our Practice Manager first\n2. Submit a written complaint if unresolved\n3. Escalate to the DCS (private) or NHS England (NHS) after 8 weeks\n\nFull details on our [Complaints page](/complaints) or contact us at **${practice.contact.email}**.`;
@@ -71,7 +71,7 @@ export default function Assistant() {
   const [open, setOpen]       = useState(false);
   const [msgs, setMsgs]       = useState<Msg[]>([{
     id:'0', role:'assistant',
-    text:`Hello! 👋 I'm the Urchfont Dental Care assistant.\n\nI can answer general questions about our practice, treatments, opening hours and booking.\n\n⚠️ I cannot provide clinical advice. For medical concerns call us on **${practice.contact.phone}** or dial **NHS 111**.`,
+    text:`Hello! 👋 Welcome to Blue Raven Dental and Facial Cosmetics' digital assistant.\n\nI can answer general questions about our practice, treatments, opening hours and booking.\n\n⚠️ I cannot provide clinical advice. For medical concerns call us on **${practice.contact.phone}** or dial **NHS 111**.`,
   }]);
   const [input, setInput]     = useState('');
   const [typing, setTyping]   = useState(false);
@@ -129,7 +129,7 @@ export default function Assistant() {
                 <div className="text-white font-semibold text-sm">Dental Assistant</div>
                 <div className="text-white/55 text-xs flex items-center gap-1">
                   <span className="w-1.5 h-1.5 rounded-full bg-green-400 animate-pulse-soft inline-block"/>
-                  Urchfont Dental Care
+                  Blue Raven Dental
                 </div>
               </div>
             </div>
