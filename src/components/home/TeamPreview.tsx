@@ -73,7 +73,7 @@ export default function TeamPreview() {
         <div className={`bg-sky-pale border border-sky-soft rounded-2xl p-5 flex flex-col md:flex-row items-start md:items-center gap-4 mb-8 ${inView ? 'animate-fade-up delay-400' : 'opacity-0'}`}>
           <Shield size={20} className="text-sky-base shrink-0"/>
           <p className="text-navy-700 text-sm leading-relaxed flex-1">
-            <strong>All dental professionals at Urchfont Dental Care hold current GDC registration.</strong>{' '}
+            <strong>All dental professionals at Blue Raven Dental and Facial Cosmetics hold current GDC registration.</strong>{' '}
             Under the Dentists Act 1984, only GDC-registered individuals may practise dentistry in the UK.
             Verify any registration at{' '}
             <a href="https://www.gdc-uk.org" target="_blank" rel="noopener noreferrer"

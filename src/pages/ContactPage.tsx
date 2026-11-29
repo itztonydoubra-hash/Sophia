@@ -51,7 +51,7 @@ export default function ContactPage() {
                   <h3 className="font-bold text-navy-800">Our Address</h3>
                 </div>
                 <address className="text-slate-dark not-italic text-sm leading-relaxed">
-                  High Street<br/>Urchfont<br/>Devizes<br/>Wiltshire<br/>SN10 4QH
+                  2-4 Halfway Road<br/>Halfway<br/>Minster on Sea<br/>Sheerness, Kent<br/>ME12 3AU
                 </address>
                 <a href={practice.address.mapsLink} target="_blank" rel="noopener noreferrer"
                    className="inline-flex items-center gap-1.5 text-sky-base text-xs font-semibold mt-3 hover:gap-2 transition-all">
@@ -82,8 +82,8 @@ export default function ContactPage() {
                 <div className="text-center p-8">
                   <MapPin size={48} className="text-sky-base mx-auto mb-4"/>
                   <p className="text-navy-800 font-semibold mb-2">Google Maps Integration</p>
-                  <p className="text-slate-dark text-sm mb-4">[PLACEHOLDER: Embed Google Maps iframe using the verified practice address at High Street, Urchfont, SN10 4QH]</p>
-                  <p className="text-slate-mid text-xs">High Street, Urchfont, Devizes, Wiltshire, SN10 4QH</p>
+                  <p className="text-slate-dark text-sm mb-4">[PLACEHOLDER: Embed Google Maps iframe using the verified practice address at 2-4 Halfway Road, Halfway, Minster on Sea, Sheerness, Kent ME12 3AU]</p>
+                  <p className="text-slate-mid text-xs">2-4 Halfway Road, Halfway, Minster on Sea, Sheerness, Kent, ME12 3AU</p>
                 </div>
               </div>
             </div>
@@ -152,7 +152,7 @@ export default function ContactPage() {
                     </div>
                     <label className="flex items-start gap-2 cursor-pointer">
                       <input type="checkbox" required className="mt-1 accent-sky-base"/>
-                      <span className="text-white/55 text-xs">I consent to Urchfont Dental Care contacting me. See <a href="/privacy-policy" className="underline hover:text-white">Privacy Policy</a>.</span>
+                      <span className="text-white/55 text-xs">I consent to Blue Raven Dental and Facial Cosmetics contacting me. See <a href="/privacy-policy" className="underline hover:text-white">Privacy Policy</a>.</span>
                     </label>
                     <button type="submit" className="w-full btn-sky text-sm py-3.5"><Calendar size={15}/> Request Appointment</button>
                   </form>
@@ -211,7 +211,7 @@ export default function ContactPage() {
                     </div>
                     <label className="flex items-start gap-2 cursor-pointer">
                       <input type="checkbox" required className="mt-1 accent-sky-base"/>
-                      <span className="text-slate-dark text-xs">I consent to Urchfont Dental Care using my data to respond to this enquiry. See <a href="/privacy-policy" className="text-sky-base hover:underline">Privacy Policy</a>.</span>
+                      <span className="text-slate-dark text-xs">I consent to Blue Raven Dental and Facial Cosmetics using my data to respond to this enquiry. See <a href="/privacy-policy" className="text-sky-base hover:underline">Privacy Policy</a>.</span>
                     </label>
                     <button type="submit" className="w-full btn-navy text-sm py-3.5"><Send size={15}/> Send Enquiry</button>
                   </form>

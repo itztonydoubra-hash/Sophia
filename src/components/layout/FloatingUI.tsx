@@ -26,7 +26,7 @@ export default function FloatingUI() {
            aria-label="Page scroll progress" />
 
       {/* WhatsApp */}
-      <a href={`https://wa.me/${practice.contact.whatsapp}?text=Hello%2C%20I%27d%20like%20to%20book%20an%20appointment%20at%20Urchfont%20Dental%20Care.`}
+      <a href={`https://wa.me/${practice.contact.whatsapp}?text=Hello%2C%20I%27d%20like%20to%20book%20an%20appointment%20at%20Blue%20Raven%20Dental%20and%20Facial%20Cosmetics.`}
          target="_blank" rel="noopener noreferrer"
          className="wa-btn" aria-label="Chat with us on WhatsApp">
         <MessageCircle size={24} />

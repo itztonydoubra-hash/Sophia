@@ -4,7 +4,7 @@ const sections = [
   {
     n: '1',
     title: 'Who We Are',
-    content: `Urchfont Dental Care ("we", "us", "our") is a dental practice located at ${practice.address.full}. We are a data controller under the UK General Data Protection Regulation (UK GDPR) and the Data Protection Act 2018.
+    content: `Blue Raven Dental and Facial Cosmetics ("we", "us", "our") is a dental and facial cosmetics practice located at ${practice.address.full}. We are a data controller under the UK General Data Protection Regulation (UK GDPR) and the Data Protection Act 2018.
 
 [PLACEHOLDER: Insert ICO Registration Number and date of registration.]
 
@@ -128,7 +128,7 @@ export default function PrivacyPolicyPage() {
         <div className="wrap relative z-10 text-center">
           <h1 className="display-lg text-white mb-5">Privacy Policy</h1>
           <p className="text-white/65 text-lg max-w-xl mx-auto">
-            How Urchfont Dental Care collects, uses and protects your personal data under UK GDPR.
+            How Blue Raven Dental and Facial Cosmetics collects, uses and protects your personal data under UK GDPR.
           </p>
         </div>
       </section>
@@ -146,7 +146,7 @@ export default function PrivacyPolicyPage() {
         <div className="wrap">
           <div className="max-w-3xl mx-auto">
             <p className="text-slate-dark text-sm leading-relaxed mb-10">
-              This Privacy Policy explains how Urchfont Dental Care collects, uses, stores and shares your personal information. It applies to patients, website visitors and anyone who contacts us. Please read it carefully.
+              This Privacy Policy explains how Blue Raven Dental and Facial Cosmetics collects, uses, stores and shares your personal information. It applies to patients, website visitors and anyone who contacts us. Please read it carefully.
             </p>
 
             <div className="space-y-10">

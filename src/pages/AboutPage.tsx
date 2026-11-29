@@ -7,21 +7,21 @@ const compliance = [
   {
     icon: Scale,
     title: 'Dentists Act 1984',
-    body: `The Dentists Act 1984 is the primary legislation governing the practice of dentistry in the United Kingdom. It establishes the General Dental Council (GDC) as the statutory regulatory body for the dental profession, requires that only GDC-registered individuals may carry out dental work in the UK, and sets out the legal framework within which all dental professionals must operate. Urchfont Dental Care operates in full compliance with the provisions of this Act.`,
+    body: `The Dentists Act 1984 is the primary legislation governing the practice of dentistry in the United Kingdom. It establishes the General Dental Council (GDC) as the statutory regulatory body for the dental profession, requires that only GDC-registered individuals may carry out dental work in the UK, and sets out the legal framework within which all dental professionals must operate. Blue Raven Dental and Facial Cosmetics operates in full compliance with the provisions of this Act.`,
     link: 'https://www.legislation.gov.uk/ukpga/1984/24',
     linkLabel: 'Dentists Act 1984',
   },
   {
     icon: Shield,
     title: 'General Dental Council (GDC)',
-    body: `The General Dental Council is the statutory regulator for all dental professionals in the UK. All dentists, dental nurses, hygienists and therapists at Urchfont Dental Care hold current GDC registration. The GDC publishes Standards for the Dental Team — a code of professional conduct covering patient care, communication, working with colleagues, maintaining knowledge and raising concerns. We are committed to meeting these standards at every appointment.`,
+    body: `The General Dental Council is the statutory regulator for all dental professionals in the UK. All dentists, dental nurses, hygienists and therapists at Blue Raven Dental and Facial Cosmetics hold current GDC registration. The GDC publishes Standards for the Dental Team — a code of professional conduct covering patient care, communication, working with colleagues, maintaining knowledge and raising concerns. We are committed to meeting these standards at every appointment.`,
     link: 'https://www.gdc-uk.org',
     linkLabel: 'Visit GDC Website',
   },
   {
     icon: Award,
     title: 'Care Quality Commission (CQC)',
-    body: `Urchfont Dental Care is registered with the Care Quality Commission — the independent regulator of health and social care in England. The CQC inspects dental practices against the Fundamental Standards of quality and safety. Our registration confirms we meet these standards. Our latest inspection report is available on request.`,
+    body: `Blue Raven Dental and Facial Cosmetics is registered with the Care Quality Commission — the independent regulator of health and social care in England. The CQC inspects dental practices against the Fundamental Standards of quality and safety. Our registration confirms we meet these standards. Our latest inspection report is available on request.`,
     link: 'https://www.cqc.org.uk',
     linkLabel: 'Visit CQC Website',
   },
@@ -53,9 +53,9 @@ export default function AboutPage() {
           <div className="pill bg-white/10 text-white border border-white/15 mb-5">
             <Heart size={13}/> Our Story
           </div>
-          <h1 className="display-lg text-white mb-5">About Urchfont Dental Care</h1>
+          <h1 className="display-lg text-white mb-5">About Blue Raven Dental and Facial Cosmetics</h1>
           <p className="text-white/65 text-lg max-w-2xl mx-auto">
-            A trusted dental practice on High Street, Urchfont, serving patients across Devizes and Wiltshire with compassionate NHS and private dental care.
+            A trusted dental and facial cosmetics practice at 2-4 Halfway Road, Halfway, Minster on Sea, serving patients across Sheerness and Kent with compassionate NHS and private care.
           </p>
         </div>
       </section>
@@ -83,7 +83,7 @@ export default function AboutPage() {
             </div>
             <div className={`relative ${inView ? 'animate-slide-right' : 'opacity-0'}`}>
               <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=800&h=600&fit=crop&q=85"
-                   alt="Urchfont Dental Care practice" className="rounded-3xl shadow-navy-lg w-full h-80 object-cover" loading="lazy"/>
+                   alt="Blue Raven Dental and Facial Cosmetics practice" className="rounded-3xl shadow-navy-lg w-full h-80 object-cover" loading="lazy"/>
             </div>
           </div>
         </div>
@@ -100,7 +100,7 @@ export default function AboutPage() {
               Regulated. Trusted. <span className="text-gradient">Accountable.</span>
             </h2>
             <p className="body-lg max-w-2xl mx-auto">
-              Urchfont Dental Care operates under a robust framework of UK healthcare law and professional regulation. Here is what that means for you as our patient.
+              Blue Raven Dental and Facial Cosmetics operates under a robust framework of UK healthcare law and professional regulation. Here is what that means for you as our patient.
             </p>
           </div>
 

@@ -29,7 +29,7 @@ export default function Testimonials() {
             What Our Patients Say
           </h2>
           <p className="text-white/60 text-lg max-w-xl mx-auto">
-            Real experiences from patients across Urchfont, Devizes and Wiltshire.
+            Real experiences from patients across Minster on Sea, Sheerness and Kent.
           </p>
 
           {/* Disclaimer */}

@@ -9,7 +9,7 @@ function respond(input: string): string {
   const q = input.toLowerCase().trim();
 
   if (/hello|hi |hey|good (morning|afternoon|evening)/i.test(q))
-    return `Hello! 👋 Welcome to Urchfont Dental Care's digital assistant.\n\nI can help with questions about our practice, treatments, opening hours and booking. How can I help today?\n\n*Note: I cannot provide clinical advice or diagnose conditions. For medical concerns, please contact our team directly.*`;
+    return `Hello! 👋 Welcome to Blue Raven Dental and Facial Cosmetics' digital assistant.\n\nI can help with questions about our practice, treatments, opening hours and booking. How can I help today?\n\n*Note: I cannot provide clinical advice or diagnose conditions. For medical concerns, please contact our team directly.*`;
 
   if (/999|a&e|ambulance|can't breathe|breathing|swallow/i.test(q))
     return `🚨 **This sounds like a medical emergency.**\n\nIf you are having difficulty breathing or swallowing, please **call 999** or go to your nearest A&E **immediately**. Do not wait for a dental appointment.`;
@@ -27,7 +27,7 @@ function respond(input: string): string {
     return `📅 **Booking an Appointment**\n\n• **Online:** Use our [booking form](/contact#book)\n• **Phone:** Call us on **${practice.contact.phone}**\n• **WhatsApp:** Message ${practice.contact.whatsapp}\n\nNew patients are very welcome — please mention if you are registering for the first time.`;
 
   if (/nhs|national health|band 1|band 2|band 3/i.test(q))
-    return `🏥 **NHS Dental Treatment**\n\nUrchfont Dental Care is proud to offer NHS dental treatment.\n\n**NHS treatment includes:**\n• Examinations (Band 1)\n• Fillings & extractions (Band 2)\n• Crowns & dentures (Band 3)\n• **Free for all under-18s**\n\n*Current NHS availability: [PLACEHOLDER — confirm with practice]*\n\nCall **${practice.contact.phone}** to enquire about NHS registration.`;
+    return `🏥 **NHS Dental Treatment**\n\nBlue Raven Dental and Facial Cosmetics is proud to offer NHS dental treatment.\n\n**NHS treatment includes:**\n• Examinations (Band 1)\n• Fillings & extractions (Band 2)\n• Crowns & dentures (Band 3)\n• **Free for all under-18s**\n\n*Current NHS availability: [PLACEHOLDER — confirm with practice]*\n\nCall **${practice.contact.phone}** to enquire about NHS registration.`;
 
   if (/private|cost|price|fee|how much|payment/i.test(q))
     return `💎 **Private Treatment Pricing**\n\nWe offer a full range of private treatments including:\n\n• Teeth whitening — from [£XXX] PLACEHOLDER\n• Dental implants — from [£X,XXX] PLACEHOLDER\n• Invisalign — from [£X,XXX] PLACEHOLDER\n• Composite bonding — from [£XXX/tooth] PLACEHOLDER\n\n*All prices are placeholder — verify with practice before launch.*\n\nBook a consultation via our [Contact page](/contact) or call **${practice.contact.phone}**.`;
@@ -56,7 +56,7 @@ function respond(input: string): string {
   if (/complaint|complain|unhappy|dissatisfied/i.test(q))
     return `📋 **Making a Complaint**\n\nWe take all feedback seriously.\n\n1. Speak to our Practice Manager first\n2. Submit a written complaint if unresolved\n3. Escalate to the DCS (private) or NHS England (NHS) after 8 weeks\n\nFull details on our [Complaints page](/complaints) or contact us at **${practice.contact.email}**.`;
 
-  return `I'm here to help with general information about Urchfont Dental Care. Try asking about:\n\n🦷 Specific treatments\n📅 How to book an appointment\n🕐 Opening hours\n📍 Where to find us\n🏥 NHS vs private\n🚨 Dental emergencies\n\nOr reach our team directly:\n📞 **${practice.contact.phone}**\n📧 **${practice.contact.email}**\n\n*I cannot provide clinical advice or diagnose conditions. For medical concerns, please contact our dental team.*`;
+  return `I'm here to help with general information about Blue Raven Dental and Facial Cosmetics. Try asking about:\n\n🦷 Specific treatments\n📅 How to book an appointment\n🕐 Opening hours\n📍 Where to find us\n🏥 NHS vs private\n🚨 Dental emergencies\n\nOr reach our team directly:\n📞 **${practice.contact.phone}**\n📧 **${practice.contact.email}**\n\n*I cannot provide clinical advice or diagnose conditions. For medical concerns, please contact our dental team.*`;
 }
 
 const QUICK = [

@@ -13,7 +13,7 @@ export default function NewPatientsPage() {
         <div className="absolute inset-0 bg-dot-navy pointer-events-none" aria-hidden="true"/>
         <div className="wrap relative z-10 text-center">
           <div className="pill bg-white/10 text-white border border-white/15 mb-5"><Users size={13}/> New Patients Welcome</div>
-          <h1 className="display-lg text-white mb-5">Joining Urchfont Dental Care</h1>
+          <h1 className="display-lg text-white mb-5">Joining Blue Raven Dental and Facial Cosmetics</h1>
           <p className="text-white/65 text-lg max-w-xl mx-auto mb-7">NHS and private patients welcome. Registering with us is simple and your first visit will put you at complete ease.</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <Link to="/contact#book" className="btn-sky text-sm"><Calendar size={15}/> Book New Patient Appointment</Link>
